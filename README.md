@@ -1,52 +1,61 @@
 # Student Grade Management System 🎓
 
-A simple C++ console-based application for managing student records and tracking academic performance.
+A C++ console-based application designed to manage student records, calculate grades, and track academic performance.
+
+This project includes two implementations using different approaches to store and manage student data.
 
 ## 📌 Features
 
-- **Add Student:** Add a new student with five grades.
-- **Display Students:** View all registered students and their grades.
-- **Search Student:** Find a student by name.
-- **Calculate Average:** Calculate each student's average grade.
-- **Pass/Fail Status:** Determine whether a student passes or fails.
-- **Class Statistics:** Display the number of passing and failing students, along with the highest and lowest averages.
-- **File Storage:** Save student records using file handling.
+- Add new students with five grades.
+- Display all student records.
+- Search for students by name.
+- Calculate student grade averages.
+- Determine Pass/Fail status.
+- Generate class statistics:
+  - Number of passing and failing students.
+  - Highest and lowest student averages.
 
-## 🛠️ Technologies & Concepts
+## 🔄 Implementations
+
+### 1. File Handling Version
+- Uses `fstream` to read and write student records.
+- Stores student data in a text file (`student.txt`).
+- Uses `istringstream` to parse stored records.
+- Keeps student data available between program runs.
+
+### 2. Vector-Based Version
+- Uses `vector<student>` to store student records.
+- Uses `struct` to organize student information.
+- Manages student data in memory during program execution.
+
+## 🛠️ Concepts & Technologies
 
 - C++
-- Structures (Struct)
+- Structures (`struct`)
 - Vectors
 - Functions
-- File Handling (`fstream`)
-- String Streams (`istringstream`)
+- File Handling
+- String Streams
 - STL Algorithms
-
-## 📂 Project Files
-
-- `project1_using_files.cpp`
-- `project1_using_struct.cpp`
 
 ## 🚀 How to Run
 
-Compile the source file using a C++ compiler:
+Compile either implementation using a C++ compiler:
 
+**File Handling Version:**
 ```bash
-g++ project1_using_struct.cpp -o student_management
+g++ student_management_file.cpp -o student_file
 ```
 
-Run the program:
-
+**Vector-Based Version:**
 ```bash
-./student_management
+g++ student_management_vector.cpp -o student_vector
 ```
 
-On Windows:
+Run the generated executable to start the program.
 
-```bash
-student_management.exe
-```
+## 🎯 Learning Goals
 
-## 🎯 Purpose
+This project was developed to practice C++ fundamentals, data structures, file handling, and problem-solving through a practical application.
 
-This project was developed to practice C++ programming fundamentals, data organization, file handling, and problem-solving through a practical application.
+It also explores two different approaches to storing and managing student records.
